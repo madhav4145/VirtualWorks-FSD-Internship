@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Profile Studio</title><link rel="stylesheet" href="style.css"></head><body><div class="shell">
+<header><b class="logo">P.</b><div><strong>Profile Studio</strong><small>Make your introduction memorable</small></div><span class="tag">CARD BUILDER</span></header>
+<section class="intro"><p class="eyebrow">YOUR PERSONAL BRAND</p><h1>Build a profile<br><em>that feels like you.</em></h1><p>Enter your details and watch your card come to life instantly.</p></section>
+<main><form id="form" class="panel"><div class="heading"><div><p class="eyebrow">CUSTOMIZE</p><h2>Your details</h2></div><span class="muted">01 / 02</span></div>
+<label for="name">Display name</label><input id="name" maxlength="45" value="Alex Morgan">
+<label for="role">Role or headline</label><input id="role" maxlength="60" value="Creative Developer">
+<label for="bio">Short bio</label><textarea id="bio" maxlength="220" rows="4">Building thoughtful digital experiences and turning curious ideas into useful products.</textarea>
+<label for="image">Profile image URL</label><input id="image" type="url" placeholder="https://example.com/photo.jpg">
+<div class="two"><div><label for="location">Location</label><input id="location" value="Chennai, India"></div><div><label for="website">Website</label><input id="website" type="url" placeholder="https://your-site.com"></div></div>
+<label>Choose a style</label><div class="themes"><button type="button" class="choice active" data-theme="violet">Violet</button><button type="button" class="choice" data-theme="ocean">Ocean</button><button type="button" class="choice" data-theme="sunset">Sunset</button><button type="button" class="choice" data-theme="mono">Mono</button></div>
+<div class="actions"><button type="reset" class="soft">Reset</button><button type="button" id="print" class="primary">Print / Save PDF ↗</button></div></form>
+<section class="preview"><div class="heading"><div><p class="eyebrow">LIVE PREVIEW</p><h2>Your card</h2></div><span class="live">● LIVE</span></div>
+<article id="card" class="profile violet"><div class="cardtop"><span>PROFILE / 01</span><b>✳</b></div><div class="avatar"><img id="portrait" alt="Profile portrait"><span id="initial">A</span></div><p class="kicker">HELLO, I'M</p><h2 id="out-name">Alex Morgan</h2><p id="out-role" class="role">Creative Developer</p><p id="out-bio" class="bio">Building thoughtful digital experiences and turning curious ideas into useful products.</p><div class="bottom"><span id="out-location">⌖ Chennai, India</span><a id="out-website" target="_blank" rel="noreferrer">Add your website</a></div></article><p class="tip">Your preview updates as you type. Print / Save PDF exports the finished card.</p></section></main>
+<footer>PROFILE STUDIO · A SMALL SPACE TO SHOW YOUR STORY</footer></div><script src="script.js"></script></body></html>

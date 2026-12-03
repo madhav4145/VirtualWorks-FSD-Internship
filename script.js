@@ -1,0 +1,9 @@
+const ids=["name","role","bio","image","location","website"],fields=Object.fromEntries(ids.map(id=>[id,document.getElementById(id)]));
+let theme="violet";
+function url(value){try{let u=new URL(value);return ["http:","https:"].includes(u.protocol)?u.href:""}catch{return ""}}
+function update(){document.querySelector("#out-name").textContent=fields.name.value.trim()||"Your Name";document.querySelector("#out-role").textContent=fields.role.value.trim()||"Your role";document.querySelector("#out-bio").textContent=fields.bio.value.trim()||"Your introduction will appear here.";document.querySelector("#out-location").textContent="⌖ "+(fields.location.value.trim()||"Your location");document.querySelector("#initial").textContent=(fields.name.value.trim()[0]||"Y").toUpperCase();let src=url(fields.image.value.trim()),img=document.querySelector("#portrait");img.src=src;img.style.display=src?"block":"none";document.querySelector("#initial").style.display=src?"none":"grid";let link=document.querySelector("#out-website"),href=url(fields.website.value.trim());link.href=href||"#";link.textContent=href?"Visit website ↗":"Add your website";document.querySelector("#card").className=`profile ${theme}`}
+Object.values(fields).forEach(f=>f.addEventListener("input",update));
+document.querySelector("#portrait").addEventListener("error",()=>{document.querySelector("#portrait").style.display="none";document.querySelector("#initial").style.display="grid"});
+document.querySelectorAll(".choice").forEach(b=>b.addEventListener("click",()=>{theme=b.dataset.theme;document.querySelectorAll(".choice").forEach(x=>x.classList.toggle("active",x===b));update()}));
+document.querySelector("#print").addEventListener("click",()=>print());
+document.querySelector("#form").addEventListener("reset",()=>setTimeout(()=>{theme="violet";document.querySelectorAll(".choice").forEach(x=>x.classList.toggle("active",x.dataset.theme==="violet"));update()},0));update();
